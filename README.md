@@ -68,8 +68,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0162-find-peak-element) |
+| [0400-nth-digit](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0400-nth-digit) |
 ## Enumeration
 |  |
 | ------- |
 | [2951-find-the-peaks](https://github.com/akashgupta80/Leetcode_withJava/tree/master/2951-find-the-peaks) |
+## Math
+|  |
+| ------- |
+| [0400-nth-digit](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0400-nth-digit) |
 <!---LeetCode Topics End-->
