@@ -25,12 +25,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0075-sort-colors) |
+| [0120-triangle](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
 | [0162-find-peak-element](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0162-find-peak-element) |
 | [2951-find-the-peaks](https://github.com/akashgupta80/Leetcode_withJava/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0120-triangle](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
 ## Trie
 |  |
