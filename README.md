@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
 | [0387-first-unique-character-in-a-string](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0387-first-unique-character-in-a-string) |
 ## String
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0075-sort-colors) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0120-triangle](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
 | [0162-find-peak-element](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0162-find-peak-element) |
@@ -79,4 +81,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0400-nth-digit](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0400-nth-digit) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 <!---LeetCode Topics End-->
