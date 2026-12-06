@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
 | [0162-find-peak-element](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0162-find-peak-element) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akashgupta80/Leetcode_withJava/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2951-find-the-peaks](https://github.com/akashgupta80/Leetcode_withJava/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0162-find-peak-element](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0162-find-peak-element) |
 | [0400-nth-digit](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0400-nth-digit) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akashgupta80/Leetcode_withJava/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Enumeration
 |  |
 | ------- |
@@ -106,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0124-binary-tree-maximum-path-sum) |
+## Matrix
+|  |
+| ------- |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akashgupta80/Leetcode_withJava/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
