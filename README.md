@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
+| [0229-majority-element-ii](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0387-first-unique-character-in-a-string) |
 ## String
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0387-first-unique-character-in-a-string) |
 ## Array
 |  |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0139-word-break) |
 | [0162-find-peak-element](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0162-find-peak-element) |
+| [0229-majority-element-ii](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0229-majority-element-ii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akashgupta80/Leetcode_withJava/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2951-find-the-peaks](https://github.com/akashgupta80/Leetcode_withJava/tree/master/2951-find-the-peaks) |
 ## Dynamic Programming
@@ -64,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0075-sort-colors) |
+| [0229-majority-element-ii](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0229-majority-element-ii) |
 ## Quicksort
 |  |
 | ------- |
@@ -112,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/akashgupta80/Leetcode_withJava/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/akashgupta80/Leetcode_withJava/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
